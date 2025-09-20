@@ -1,0 +1,25 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+    background-color: lightblue;
+    color: brown;
+}
+h1{
+    text-align: center;
+    color: red;
+}
+li{
+    margin:10px;
+}
+a{
+    font-weight: bold;
+}
+a:hover{
+    color:yellow;
+}
+a:active{
+    color:black;
+}
+a:visited{
+    color:gray;
+}

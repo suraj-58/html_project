@@ -1,0 +1,13 @@
+#include<stdio.h>
+
+int main(){
+    int i = 5;
+    for(int i=0;i<15;i++){
+        if(i==5){
+            //break;
+            continue;
+            }
+        printf("i is %d\n", i);
+    }
+    return 0;
+}

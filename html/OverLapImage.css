@@ -1,0 +1,27 @@
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    background-color: #f3f3f3;
+}
+.A1{
+    position: relative;
+    width: 500px;
+    height: 400px;
+}
+.I1{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+}
+.I2{
+    position: absolute;
+    width: 70%;
+    height: auto;
+    top: 30px;
+    left: 50px;
+    z-index: 2;
+    border: 2px solid #000;
+}

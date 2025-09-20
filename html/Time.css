@@ -1,0 +1,19 @@
+h1, td{
+    text-align: center;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+th, td{
+    border: 2px solid black;
+    padding: 5px;
+}
+thead th{
+    background: blue;
+    color: white;
+}
+body{
+    font-weight: bold;
+}
